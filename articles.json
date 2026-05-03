@@ -1,0 +1,8 @@
+[
+  {
+    "file": "vrp-report.md",
+    "title": "Bypassing EDR via Silent Credential Poisoning in Chromium",
+    "date": "2026-05-04",
+    "excerpt": "Modern enterprise security relies heavily on Endpoint Detection and Response (EDR) solutions to monitor anomalous process behavior, u..."
+  }
+]

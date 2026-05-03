@@ -1,0 +1,211 @@
+/* CSS Reset and Base Styles */
+:root {
+    --text-color: #000000;
+    --bg-color: #ffffff;
+    --link-color: #1a0dab;
+    --link-hover: #d14836;
+    --meta-color: #555555;
+    --code-bg: #f5f5f5;
+    --border-color: #e0e0e0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: var(--link-hover);
+}
+
+/* Header */
+.site-header {
+    border-bottom: 1px solid var(--border-color);
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.site-title a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.site-title a:hover {
+    text-decoration: none;
+}
+
+/* Article Lists */
+.article-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.article-item {
+    margin-bottom: 40px;
+}
+
+.article-item h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+}
+
+.article-item h2 a {
+    color: var(--text-color);
+}
+
+.article-item h2 a:hover {
+    color: var(--link-hover);
+}
+
+.article-meta {
+    font-size: 0.9rem;
+    color: var(--meta-color);
+    margin-bottom: 15px;
+    font-family: monospace;
+}
+
+.article-excerpt {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.read-more {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Archive List */
+.archive-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.archive-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.archive-date {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    padding: 4px 8px;
+    margin-right: 20px;
+    min-width: 100px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.archive-title a {
+    color: var(--text-color);
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+/* Single Article View */
+.article-content {
+    margin-bottom: 60px;
+}
+
+.article-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.article-content pre {
+    background-color: var(--code-bg);
+    padding: 15px;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-size: 0.9rem;
+}
+
+.article-content code {
+    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+    background-color: var(--code-bg);
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.article-content pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+.article-content blockquote {
+    border-left: 4px solid #ccc;
+    margin: 0;
+    padding-left: 15px;
+    color: #555;
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid var(--border-color);
+    padding: 20px 0;
+    margin-top: 60px;
+    font-size: 0.8rem;
+    color: var(--meta-color);
+    text-align: center;
+}
+
+/* Utilities */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--meta-color);
+    font-style: italic;
+}
+
+.error {
+    color: #d14836;
+    padding: 20px;
+    border: 1px solid #d14836;
+    border-radius: 4px;
+    background-color: #fdf5f5;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+}
